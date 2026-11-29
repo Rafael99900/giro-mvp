@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salário Seguro | Giro</title>
+  <link rel="stylesheet" href="tailwind.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="min-h-screen lg:grid lg:grid-cols-[248px_minmax(0,1fr)]">
+  <aside class="barra flex flex-col px-5 py-7 lg:min-h-screen lg:pt-[34px]" aria-label="Menu da Giro">
+    <div class="px-3">
+      <p class="text-[28px] font-bold leading-tight">GIRO</p>
+      <p class="mt-1 text-xs text-[#b0c2d6]">Renda variável, com direção.</p>
+    </div>
+    <nav class="mt-5 lg:mt-[70px]" aria-label="Seções do protótipo">
+      <ul class="flex flex-wrap gap-1 lg:flex-col lg:gap-3.5">
+        <li><a class="menu-item atual" href="#visao-geral" aria-current="page">Visão geral</a></li>
+        <li><span class="menu-item">Movimentações</span></li>
+        <li><span class="menu-item">Projeção</span></li>
+        <li><span class="menu-item">Simular</span></li>
+        <li><span class="menu-item">Planejamento</span></li>
+      </ul>
+    </nav>
+    <p class="mt-auto hidden px-3 pb-[66px] text-[13px] font-semibold lg:block"><span class="mr-2">RS</span> Rafael Santos</p>
+  </aside>
+  <main id="visao-geral" class="w-full max-w-[1138px] px-4 pb-10 pt-7 sm:px-8 lg:px-11 lg:pt-9">
+    <header class="mb-7 lg:mb-9">
+      <h1 class="text-[28px] font-bold leading-tight">Boa tarde, Rafael</h1>
+      <p class="secundario mt-1.5 text-sm">Aqui está o resumo do seu planejamento desta semana.</p>
+    </header>
+
+    <section class="barra grid gap-5 rounded-[18px] p-6 sm:grid-cols-[minmax(0,1fr)_auto] sm:p-9 lg:min-h-[196px]" aria-labelledby="salario">
+      <div>
+        <h2 id="salario" class="font-semibold text-[#c2d4e5]">Salário Seguro</h2>
+        <p class="mt-2 text-4xl font-bold leading-tight sm:text-[42px]">R$ 1.240,00</p>
+        <p class="mt-2 max-w-[440px] text-[13px] leading-snug text-[#c2d4e5]">Valor estimado para uso no período sem comprometer os valores já reservados.</p>
+      </div>
+      <div class="flex flex-col items-start gap-2 sm:items-end sm:gap-10">
+        <p class="rounded-full bg-[#15253d] px-5 py-2 text-[13px] font-semibold sm:min-w-[206px] sm:text-center">Semana de 13 a 19 out</p>
+        <p class="text-xs text-[#a6bad1]">Exemplo de atualização às 15:42</p>
+      </div>
+    </section>
+
+    <section class="mt-7 grid gap-3 sm:grid-cols-3 sm:gap-6" aria-label="Resumo financeiro">
+      <article class="rounded-2xl bg-white p-5 sm:min-h-32">
+        <h2 class="selo receita">Receitas</h2>
+        <p class="mt-3 text-2xl font-bold sm:mt-4">R$ 2.890,00</p>
+      </article>
+      <article class="rounded-2xl bg-white p-5 sm:min-h-32">
+        <h2 class="selo compromisso">Compromissos</h2>
+        <p class="mt-3 text-2xl font-bold sm:mt-4">R$ 950,00</p>
+      </article>
+      <article class="rounded-2xl bg-white p-5 sm:min-h-32">
+        <h2 class="selo reserva">Reserva</h2>
+        <p class="mt-3 text-2xl font-bold sm:mt-4">R$ 700,00</p>
+      </article>
+    </section>
+
+    <div class="mt-7 grid gap-4 xl:grid-cols-[minmax(0,690fr)_minmax(0,324fr)] xl:gap-9">
+      <section class="rounded-[18px] bg-white p-5 sm:p-8" aria-labelledby="calculo">
+        <h2 id="calculo" class="text-[19px] font-bold">Como chegamos a esse valor</h2>
+        <dl class="mt-4 text-sm">
+          <div class="linha"><dt>Receitas da semana</dt><dd class="valor-receita">+ R$ 2.890,00</dd></div>
+          <div class="linha"><dt>Despesas e compromissos</dt><dd class="valor-compromisso">− R$ 950,00</dd></div>
+          <div class="linha"><dt>Reserva preservada</dt><dd class="valor-reserva">− R$ 700,00</dd></div>
+          <div class="linha total"><dt>Salário Seguro</dt><dd>R$ 1.240,00</dd></div>
+        </dl>
+      </section>
+      <section class="rounded-[18px] bg-white p-5 sm:p-8" aria-labelledby="proxima">
+        <h2 id="proxima" class="text-lg font-bold">Próxima decisão</h2>
+        <p class="secundario mt-3 text-sm">Quer saber se uma compra cabe no seu planejamento?</p>
+        <details class="mt-5 lg:mt-8">
+          <summary class="acao">Simular uma despesa</summary>
+          <p class="secundario mt-3 text-sm">Neste exemplo, uma compra de R$ 600,00 reduziria seu Salário Seguro de R$ 1.240,00 para <strong>R$ 640,00</strong>.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  --fundo: #f6f9fb;
+  --marinho: #0e1a2d;
+  --texto: #1a2532;
+  --secundario: #536478;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body { background: var(--fundo); color: var(--texto); }
+.barra { background: var(--marinho); color: #fff; }
+.secundario { color: var(--secundario); }
+
+.menu-item {
+  display: block;
+  padding: 7px 12px;
+  border-radius: 10px;
+  color: #c4d1e0;
+  font-size: 14px;
+}
+.menu-item.atual { background: #15253d; color: #fff; font-weight: 600; }
+@media (min-width: 1024px) {
+  .menu-item { padding: 11px 36px; }
+}
+
+.selo {
+  display: inline-flex;
+  min-width: 0;
+  justify-content: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+@media (min-width: 768px) {
+  .selo { min-width: 140px; }
+}
+.receita { background: #eaf8f0; color: #156c41; }
+.compromisso { background: #feeced; color: #ac2d32; }
+.reserva { background: #fef7e0; color: #80560d; }
+
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  color: var(--secundario);
+}
+.linha dd { flex-shrink: 0; text-align: right; font-weight: 600; }
+.valor-receita { color: #156c41; }
+.valor-compromisso { color: #ac2d32; }
+.valor-reserva { color: #80560d; }
+.total { color: var(--texto); font-weight: 700; }
+.total dd { color: #09645d; }
+
+.acao {
+  display: list-item;
+  list-style-position: inside;
+  border-radius: 10px;
+  background: #08776f;
+  padding: 13px 12px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+.acao:hover { background: #09645d; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #c47600; outline-offset: 4px; }
